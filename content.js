@@ -11,7 +11,7 @@ const portfolioContent = {
     { date: "APRIL – MAY 2026", role: "Summer Intern — Data Analytics & Product Development", organisation: "RTIH Tirupati", description: "Researched India's startup-incubator ecosystem by collecting, cleaning and analysing DPIIT and incubator data from government REST APIs. Built data-visualisation dashboards for the Hub Analytics platform and supported product documentation and recruitment operations." },
     { date: "JUNE – JULY 2025", role: "AI & ML Intern", organisation: "IBM & Edunet Foundation · AICTE Programme", description: "Worked on machine-learning models using Python and scikit-learn, including data preprocessing, feature engineering, model evaluation and experimentation." }
   ],
-  skills: ["Python", "SQL", "C", "Machine Learning", "LLMs", "AI Agents", "RAG", "NLP", "PyTorch", "scikit-learn", "React", "TypeScript", "REST APIs", "Git", "Tree based Models", "Random Forest", "Data Analysis"],
+  skills: ["Python", "SQL", "C", "Machine Learning", "LLMs", "AI Agents", "RAG", "NLP", "PyTorch", "scikit-learn", "React", "REST APIs", "Git", "Tree based Models", "Random Forest", "Data Analysis"],
   achievements: [
     { label: "GATE · 2026", title: "GATE DA — AIR 5262", detail: "Score: 422" },
     { label: "HACKATHON · 2025", title: "First Place · SocioHack", detail: "ICSRF ’25 · Team Astrix" },
